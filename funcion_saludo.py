@@ -5,4 +5,4 @@ def calcular_imc(peso, altura):
 peso = float(input(" cuanto pesas? (en kg:"))
 altura = float(input(" cuanto medis? (en metros:"))
 
-calcular_imc( 75, 1.65)
+calcular_imc(peso, altura)
